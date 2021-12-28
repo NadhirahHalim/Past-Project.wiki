@@ -12,4 +12,6 @@ Graph simulation is a project that needs us to make an algorithm that can detect
 
 The webnote website is a website where anyone could go and save their notes in there, it is a simple website as it is the first website I have ever code by learning from internet and youtube. 
 
+The past projects can be viewed in the code button on above left.
+
 That is all for now. Thank you!
